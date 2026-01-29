@@ -25,7 +25,7 @@ export default function WhyChooseUs() {
               <h3 className="text-2xl md:text-3xl font-semibold text-black mb-2 md:mb-4 font-crimson">
                 {reason.title}
               </h3>
-              <p className="font-normal text-sm md:text-base text-gray-600 leading-relaxed font-dm">
+              <p className="font-normal text-sm md:text-base text-black leading-relaxed font-dm">
                 {reason.description}
               </p>
             </div>
