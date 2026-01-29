@@ -45,11 +45,9 @@ export function OurStory() {
             challenge faced by modern businesses, unreliable power, fragmented
             connectivity, and inefficient digital systems. We exist to build
             infrastructure that works seamlessly, intelligently, and at scale.
-            <p className="text-lg md:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
-              By combining alternative power solutions, enterprise networking,
-              and custom digital systems, IDN delivers a unified approach to
-              business infrastructure.
-            </p>
+            By combining alternative power solutions, enterprise networking, and
+            custom digital systems, IDN delivers a unified approach to business
+            infrastructure.
           </p>
           <p className="text-lg md:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
             Our solutions are designed to reduce complexity, improve efficiency,
