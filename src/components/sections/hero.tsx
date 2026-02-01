@@ -59,9 +59,9 @@ export default function Hero() {
         and securely.
       </p>
 
-      <button className="text-xs md:text-sm mt-8 rounded-full font-bold bg-white hover:bg-blue-700 px-3 md:px-6 py-2 md:py-3 text-blue-600 hover:text-white transition-colors relative z-10 flex items-center gap-2 font-crimson ">
+      <button className="text-xs md:text-sm mt-8 rounded-full font-bold bg-white hover:bg-blue-700 px-3 md:px-6 py-2 md:py-3 text-[#0239FE] hover:text-white transition-colors relative z-10 flex items-center gap-2 font-crimson ">
         Get In Touch
-        <span className="rounded-full bg-blue-600 p-1 md:p-1.5 text-white">
+        <span className="rounded-full bg-[#0239FE] p-1 md:p-1.5 text-white">
           <MoveUpRight className="w-3.5 md:w-4 h-3.5 md:h-4" />
         </span>
       </button>

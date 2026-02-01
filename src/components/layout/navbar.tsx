@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { Menu, X } from "lucide-react";
 
 export default function Navbar() {
@@ -10,22 +11,34 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="absolute top-0 left-0 w-full z-50 px-4 md:px-6 py-6">
+      <nav className="fixed top-6 left-0 w-full z-50 px-4 md:px-6">
         <div className="flex items-center justify-between max-w-7xl mx-auto font-crimson">
           {/* Desktop Navigation - Hidden on mobile */}
           <div className="hidden md:flex gap-6 rounded-full bg-white/20 backdrop-blur-md px-6 py-2 shadow-sm">
-            <a className="text-black hover:bg-blue-600 hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer">
+            <Link
+              href="/"
+              className="text-black hover:bg-[#0239FE] hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer transition-colors"
+            >
               Home
-            </a>
-            <a className="text-black hover:bg-blue-600 hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer">
+            </Link>
+            <Link
+              href="/about"
+              className="text-black hover:bg-[#0239FE] hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer transition-colors"
+            >
               About Us
-            </a>
-            <a className="text-black hover:bg-blue-600 hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer">
+            </Link>
+            <Link
+              href="/services"
+              className="text-black hover:bg-[#0239FE] hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer transition-colors"
+            >
               Services
-            </a>
-            <a className="text-black hover:bg-blue-600 hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer">
+            </Link>
+            <Link
+              href="/leaders"
+              className="text-black hover:bg-[#0239FE] hover:text-white py-1 px-2 rounded-full text-sm cursor-pointer transition-colors"
+            >
               Leaders
-            </a>
+            </Link>
           </div>
 
           {/* Logo/Brand Space for Mobile */}
@@ -34,14 +47,17 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Contact Button - Hidden on mobile */}
-          <button className="hidden md:block rounded-full bg-white font-bold hover:bg-blue-600 hover:text-white text-[#120ECF] px-4 py-2 text-sm">
+          <Link
+            href="/contact"
+            className="hidden md:block rounded-full bg-white/40 backdrop-blur-md font-bold hover:bg-[#0239FE] hover:text-white text-[#120ECF] px-4 py-2 text-sm"
+          >
             Contact Us
-          </button>
+          </Link>
 
           {/* Mobile Menu Toggle Button */}
           <button
             onClick={toggleMenu}
-            className="md:hidden rounded-full bg-white/20 backdrop-blur-md p-2 text-white hover:bg-blue-600 transition-colors"
+            className="md:hidden rounded-full bg-white/20 backdrop-blur-md p-2 text-white hover:bg-[#0239FE] transition-colors"
             aria-label="Toggle menu"
           >
             {isMenuOpen ? (
@@ -60,21 +76,36 @@ export default function Navbar() {
         >
           <div className="mt-4 rounded-2xl bg-white/20 backdrop-blur-md shadow-lg p-4 max-w-7xl mx-auto">
             <div className="flex flex-col gap-2">
-              <a className="  hover:bg-blue-600 hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-white transition-colors">
+              <Link
+                href="/"
+                className="  hover:bg-[#0239FE] hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-shadow-white transition-colors"
+              >
                 Home
-              </a>
-              <a className=" hover:bg-blue-600 hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-white transition-colors">
+              </Link>
+              <Link
+                href="/about"
+                className=" hover:bg-[#0239FE] hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-shadow-white transition-colors"
+              >
                 About Us
-              </a>
-              <a className="hover:bg-blue-600 hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-white transition-colors">
+              </Link>
+              <Link
+                href="/services"
+                className="hover:bg-[#0239FE] hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-shadow-white transition-colors"
+              >
                 Services
-              </a>
-              <a className=" hover:bg-blue-600 hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-white transition-colors">
+              </Link>
+              <Link
+                href="/leaders"
+                className=" hover:bg-[#0239FE] hover:text-white py-3 px-4 rounded-full text-sm cursor-pointer text-shadow-white transition-colors"
+              >
                 Leaders
-              </a>
-              <button className="mt-2 rounded-full bg-white/30 hover:bg-blue-600 hover:text-white text-white px-4 py-3 text-sm transition-colors">
+              </Link>
+              <Link
+                href="/contact"
+                className="mt-2 rounded-full bg-white/20 hover:bg-[#0239FE] hover:text-white text-shadow-white px-4 py-3 text-sm transition-colors block text-center"
+              >
                 Contact Us
-              </button>
+              </Link>
             </div>
           </div>
         </div>
