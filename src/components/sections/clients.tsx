@@ -16,7 +16,7 @@ export default function ClientsSection() {
               alt={client.name}
               width={60}
               height={60}
-              className="w-12 md:w-15 h-12 md:h-15 object-contain grayscale hover:grayscale-0 transition"
+              className="w-12 md:w-15 h-12 md:h-15 object-contain grayscale active:grayscale-0 transition"
             />
           </div>
         ))}

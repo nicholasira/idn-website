@@ -1,5 +1,4 @@
-import FooterBlue from "@/components/layout/footer-blue";
-import NavbarLight from "@/components/layout/navbar-light";
+import Footer from "@/components/layout/footer";
 
 export default function AboutLayout({
   children,
@@ -8,9 +7,8 @@ export default function AboutLayout({
 }) {
   return (
     <>
-      <NavbarLight />
       <main>{children}</main>
-      <FooterBlue />
+      <Footer />
     </>
   );
 }

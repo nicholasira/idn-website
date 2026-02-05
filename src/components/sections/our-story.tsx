@@ -11,23 +11,23 @@ import {
 
 export function OurStory() {
   return (
-    <section className="py-18 md:py-24 px-4 md:px-6 max-w-7xl mx-auto">
-      <div className="grid grid-cols-1 lg:grid-cols-10 gap-3 md:gap-4 mb-12">
+    <section className="py-18 lg:py-28 px-6 lg:px-8 max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-10 gap-3 lg:gap-4 mb-12">
         {/* Left Side - Breadcrumb (30%) */}
-        <div className="lg:col-span-3 flex items-center justify-start">
+        <div className="lg:col-span-2 flex items-center justify-start">
           <Breadcrumb>
-            <BreadcrumbList className="text-lg md:text-xl">
+            <BreadcrumbList className="text-lg lg:text-xl">
               <BreadcrumbItem>
                 <BreadcrumbLink
                   asChild
-                  className="text-lg md:text-xl text-gray-500 hover:text-gray-700 font-dm"
+                  className="text-lg lg:text-xl text-gray-500 active:text-gray-700 font-dm"
                 >
                   <Link href="/">Home</Link>
                 </BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator className="text-gray-400" />
               <BreadcrumbItem>
-                <BreadcrumbPage className="text-lg md:text-xlfont-bold text-black font-dm">
+                <BreadcrumbPage className="text-lg lg:text-xl font-normal text-black font-dm">
                   About Us
                 </BreadcrumbPage>
               </BreadcrumbItem>
@@ -36,11 +36,11 @@ export function OurStory() {
         </div>
 
         {/* Right Side - Our Story Content (70%) */}
-        <div className="lg:col-span-7 space-y-4">
-          <h2 className="text-5xl md:text-6xl font-bold text-black font-crimson">
+        <div className="lg:col-span-8 space-y-4 text-justify">
+          <h2 className="text-5xl lg:text-6xl font-bold text-black font-crimson">
             Our Story.
           </h2>
-          <p className="text-lg md:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
+          <p className="text-lg lg:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
             Interdigital Data Networks (IDN) was founded to solve a common
             challenge faced by modern businesses, unreliable power, fragmented
             connectivity, and inefficient digital systems. We exist to build
@@ -49,11 +49,11 @@ export function OurStory() {
             custom digital systems, IDN delivers a unified approach to business
             infrastructure.
           </p>
-          <p className="text-lg md:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
+          <p className="text-lg lg:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
             Our solutions are designed to reduce complexity, improve efficiency,
             and ensure organizations operate with stability and confidence.{" "}
           </p>
-          <p className="text-lg md:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
+          <p className="text-lg lg:text-2xl font-normal text-[#2E363B] leading-relaxed font-dm">
             Driven by technical expertise and a commitment to long-term
             performance, IDN partners with forward thinking businesses to deploy
             reliable systems that support growth today and enable innovation for
@@ -64,7 +64,7 @@ export function OurStory() {
 
       {/* Bottom - Image Grid */}
       <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-        <div className="relative h-48 md:h-56 lg:h-64 rounded-lg overflow-hidden">
+        <div className="relative h-48 lg:h-64 rounded-lg overflow-hidden">
           <Image
             src="/team-collaboration.png"
             alt="Team collaboration"
@@ -72,7 +72,7 @@ export function OurStory() {
             className="object-cover"
           />
         </div>
-        <div className="relative h-48 md:h-56 lg:h-64 rounded-lg overflow-hidden">
+        <div className="relative h-48 lg:h-64 rounded-lg overflow-hidden">
           <Image
             src="/team-meetings.png"
             alt="Professional meeting"
@@ -80,7 +80,7 @@ export function OurStory() {
             className="object-cover"
           />
         </div>
-        <div className="relative h-48 md:h-56 lg:h-64 rounded-lg overflow-hidden">
+        <div className="relative h-48 lg:h-64 rounded-lg overflow-hidden">
           <Image
             src="/team-collaboration.png"
             alt="Office workspace"
@@ -88,7 +88,7 @@ export function OurStory() {
             className="object-cover"
           />
         </div>
-        <div className="relative h-48 md:h-56 lg:h-64 rounded-lg overflow-hidden">
+        <div className="relative h-48 lg:h-64 rounded-lg overflow-hidden">
           <Image
             src="/team-meetings.png"
             alt="Team discussion"
@@ -96,7 +96,7 @@ export function OurStory() {
             className="object-cover"
           />
         </div>
-        <div className="relative h-48 md:h-56 lg:h-64 rounded-lg overflow-hidden">
+        <div className="relative h-48 lg:h-64 rounded-lg overflow-hidden">
           <Image
             src="/team-collaboration.png"
             alt="Consultation meeting"
@@ -104,7 +104,7 @@ export function OurStory() {
             className="object-cover"
           />
         </div>
-        <div className="relative h-48 md:h-56 lg:h-64 rounded-lg overflow-hidden">
+        <div className="relative h-48 lg:h-64 rounded-lg overflow-hidden">
           <Image
             src="/team-meetings.png"
             alt="Professional workspace"
