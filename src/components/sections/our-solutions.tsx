@@ -29,7 +29,7 @@ export default function OurSolutions() {
               value={solution.id}
               className="border-0 mb-3 md:mb-4 font-crimson"
             >
-              <AccordionTrigger className="bg-[#F0F8FE] hover:bg-[#E0F2FE] px-4 md:px-6 py-2 md:py-4 rounded-lg text-lg md:text-2xl font-semibold text-black">
+              <AccordionTrigger className="bg-[#F0F8FE] active:bg-[#E0F2FE] px-4 md:px-6 py-2 md:py-4 rounded-lg text-lg md:text-2xl font-semibold text-black">
                 {solution.title}
               </AccordionTrigger>
 
