@@ -1,6 +1,6 @@
 import Footer from "@/components/layout/footer";
 
-export default function AboutLayout({
+export default function LeadersLayout({
   children,
 }: {
   children: React.ReactNode;
