@@ -18,13 +18,13 @@ export const solutions: Solution[] = [
     title: "Network Infrastructure",
     description:
       "Design, deployment, and maintenance of secure and scalable network infrastructure for enterprises and institutions.",
-    image: "/our-solutions.svg",
+    image: "/our-solutions2.svg",
   },
   {
     id: "digital-systems",
     title: "Digital Systems Integration",
     description:
       "We integrate modern digital systems to optimize operations, improve efficiency, and support digital transformation.",
-    image: "/our-solutions.svg",
+    image: "/our-solutions3.svg",
   },
 ];
