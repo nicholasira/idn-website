@@ -31,7 +31,7 @@ export default function WhoWeAre() {
               future. faster, and deliver care that makes a difference.
             </p>
 
-            <button className="text-xs md:text-sm mt-6 md:mt-8 rounded-full font-bold bg-[#2563eb] hover:bg-[#1d4ed8] px-3 md:px-6 py-1.5 md:py-3 text-white hover:text-white transition-colors flex items-center gap-2 font-crimson ">
+            <button className="text-xs md:text-sm mt-6 md:mt-8 rounded-full font-bold bg-[#2563eb] active:bg-[#1d4ed8] px-3 md:px-6 py-1.5 md:py-3 text-white active:text-white transition-colors flex items-center gap-2 font-crimson ">
               Learn More
               <span className="rounded-full bg-white p-1 md:p-1.5 text-black">
                 <MoveUpRight className="w-3 md:w-4 h-3 md:h-4" />

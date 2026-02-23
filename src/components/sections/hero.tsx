@@ -1,4 +1,7 @@
+"use client";
+
 import { MoveUpRight } from "lucide-react";
+import { motion } from "motion/react";
 
 export default function Hero() {
   return (
@@ -6,13 +9,37 @@ export default function Hero() {
       {/* Background layers */}
       <div className="absolute inset-0 -z-20">
         {/* Base gradient image */}
-        <div
+        <motion.div
           className="absolute inset-0"
           style={{
             backgroundImage: "url('/blue-grad.svg')",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
+            backgroundSize: "150% 150%",
+            backgroundPosition: "50% 50%",
             backgroundRepeat: "no-repeat",
+          }}
+          animate={{
+            backgroundPosition: [
+              "40% 50%",
+              "60% 50%",
+              "50% 75%",
+              "50% 85%",
+              "40% 50%",
+            ],
+            backgroundSize: [
+              "150% 150%",
+              "155% 150%",
+              "155% 150%",
+              "155% 150%",
+              "150% 150%",
+            ],
+          }}
+          transition={{
+            duration: 8,
+            ease: "linear",
+            repeat: Infinity,
+            repeatType: "loop",
+            delay: 0.001,
+            times: [0, 0.33, 0.5, 0.67, 1],
           }}
         />
 
@@ -49,7 +76,8 @@ export default function Hero() {
 
       {/* Content */}
       <h1 className="text-3xl md:text-6xl font-semibold max-w-4xl relative z-10 font-crimson text-black">
-        Your <span className="text-[#120ECF] font-covered">Trusted</span>{" "}
+        Your{" "}
+        <span className="font-normal text-[#120ECF] font-covered">Trusted</span>{" "}
         Partner for Power, Networks, and Digital Systems
       </h1>
 
@@ -59,9 +87,9 @@ export default function Hero() {
         and securely.
       </p>
 
-      <button className="text-xs md:text-sm mt-8 rounded-full font-bold bg-white hover:bg-blue-700 px-3 md:px-6 py-2 md:py-3 text-blue-600 hover:text-white transition-colors relative z-10 flex items-center gap-2 font-crimson ">
+      <button className="text-xs md:text-sm mt-8 rounded-full font-bold bg-white active:bg-blue-700 px-3 md:px-6 py-2 md:py-3 text-[#0239FE] active:text-white transition-colors relative z-10 flex items-center gap-2 font-crimson ">
         Get In Touch
-        <span className="rounded-full bg-blue-600 p-1 md:p-1.5 text-white">
+        <span className="rounded-full bg-[#0239FE] p-1 md:p-1.5 text-white">
           <MoveUpRight className="w-3.5 md:w-4 h-3.5 md:h-4" />
         </span>
       </button>

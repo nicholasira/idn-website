@@ -122,7 +122,7 @@ export default function Testimonials() {
           {testimonials.map((t) => (
             <div key={t.id} className="bg-white">
               {/* Company Name */}
-              <p className="font-bold text-blue-600 mb-4 md:mb-6 text-xl md:text-3xl font-crimson">
+              <p className="font-bold text-[#0239FE] mb-4 md:mb-6 text-xl md:text-3xl font-crimson">
                 {t.company}
               </p>
               {/* Quote */}
@@ -140,7 +140,7 @@ export default function Testimonials() {
                   height={50}
                 />
                 <div>
-                  <p className="font-medium text-gray-900 text-sm md:text-lg font-dm">
+                  <p className="font-medium text-black text-sm md:text-lg font-dm">
                     {t.name}
                   </p>
                   <p className="font-normal text-sm md:text-sm text-gray-500 font-dm">
