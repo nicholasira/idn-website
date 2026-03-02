@@ -3,16 +3,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Facebook, Instagram, Twitter } from "lucide-react";
-import { usePathname } from "next/navigation";
 
 export default function Footer() {
-  const pathname = usePathname();
-
-  // Determine if we're on a blue footer page (about, services, leaders)
-  const isBlueBg =
-    pathname === "/about" ||
-    pathname === "/services" ||
-    pathname === "/leaders";
+  const isBlueBg = true;
   return (
     <footer
       className={`${isBlueBg ? "bg-[#0239FE] text-white" : "bg-white border-t border-gray-200"}`}
